@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cliffs — Software Solutions</title>
+  <meta name="description" content="Cliffs — custom software, cloud apps and consulting." />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome (icons) -->
+  <script src="https://kit.fontawesome.com/yourkitid.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- HEADER / NAV -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">CLIFFS</div>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Built for scale. Designed for people.</h1>
+        <p>Cliffs builds product-grade web and cloud applications, and partners with startups and enterprises to deliver reliable software.</p>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+      <div class="hero-image">
+        <img src="images\hero-placeholder.jpg" alt="Team collaborating on software" />
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section container">
+    <h2 class="section-title">Services</h2>
+    <div class="grid services-grid">
+      <div class="card">
+        <i class="fas fa-cloud card-icon"></i>
+        <h3>Cloud Engineering</h3>
+        <p>Architecture, migration and cost-optimised cloud solutions (AWS / GCP / Azure).</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-code card-icon"></i>
+        <h3>Product Development</h3>
+        <p>End-to-end development: APIs, web apps, microservices, and automation pipelines.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-shield-alt card-icon"></i>
+        <h3>Security & Compliance</h3>
+        <p>Secure design, audits, and compliance readiness for GDPR / ISO / SOC2.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK / PORTFOLIO -->
+  <section id="work" class="section container">
+    <h2 class="section-title">Selected Work</h2>
+    <div class="grid work-grid">
+      <figure class="work-item">
+        <img src="images\work1.jpg" alt="Project screenshot 1">
+        <figcaption>Fintech dashboard — analytics & reporting</figcaption>
+      </figure>
+      <figure class="work-item">
+        <img src="images\work2.jpg" alt="Project screenshot 2">
+        <figcaption>Supply-chain optimisation platform</figcaption>
+      </figure>
+      <figure class="work-item">
+        <img src="images\work3.jpg" alt="Project screenshot 3">
+        <figcaption>Marketplace MVP — launch & scale</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about container">
+    <h2 class="section-title">About Cliffs</h2>
+    <p>We are a product-first engineering team focused on solving complex problems through simple, maintainable software. Founded in 20XX, we help teams ship faster and operate reliably.</p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact container">
+    <h2 class="section-title">Contact Us</h2>
+    <p>For partnerships, RFPs or hiring, email <a href="mailto:hello@cliffs.co">hello@cliffs.co</a> or use the form below.</p>
+
+    <form class="contact-form" action="#" method="post" onsubmit="alert('This is a demo form — integrate backend to submit.'); return false;">
+      <input type="text" name="name" placeholder="Your name" required>
+      <input type="email" name="email" placeholder="Email address" required>
+      <textarea name="message" rows="4" placeholder="How can we help?" required></textarea>
+      <button class="btn" type="submit">Send message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Cliffs — All rights reserved.</div>
+      <div class="socials">
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // small JS: set current year and responsive menu toggle
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const btn = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    btn.addEventListener('click', () => nav.classList.toggle('nav-open'));
+  </script>
+</body>
+</html>
+
+
